@@ -1,0 +1,13 @@
+package myfolder;
+
+import java.util.Scanner;
+
+public class Ternaroperator {
+    public static void main(String[] args) {
+      Scanner sc =new Scanner(System.in) ;
+       int marks=sc.nextInt();
+       String result = (marks>90)?"high" :
+       (marks>70)?"lower":"low";
+       System.out.println("the result is" +result);
+    }
+}
